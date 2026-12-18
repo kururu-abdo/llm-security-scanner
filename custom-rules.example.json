@@ -1,0 +1,1 @@
+{"rules":[{"category":"data-leakage","cwe":"CWE-200","id":"CUSTOM-001","message":"Internal codename must not reach an external model provider.","owasp":"LLM02:2025 Sensitive Information Disclosure","pattern":"\\bproject-falcon-internal\\b","severity":"medium","suggestion":"Replace the codename with a generic description before prompting.","title":"Internal codename mentioned"}]}
