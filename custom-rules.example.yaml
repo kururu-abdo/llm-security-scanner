@@ -1,0 +1,8 @@
+# Supported YAML subset: a list of flat key: value mappings.
+- id: CUSTOM-001
+  title: Internal codename mentioned
+  pattern: "project-falcon-internal"
+  severity: medium
+  category: data-leakage
+  message: Internal codename must not reach an external model provider.
+  suggestion: Replace the codename with a generic description before prompting.
